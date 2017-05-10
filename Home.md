@@ -8,7 +8,7 @@ It is known that banks are among the places that get crowded the most. A lot of 
 Therefore, if there is no immediate solution for the crowd itself, at least a person should be able to avoid the crowded time.
 
 # Services:
-## The application provides two services:
+The application provides two services:
 ### 1) Crowdedness of Branches:
    Display in real time the current number of customers within a bank branches.
 ### 2) Lowest crowed Branch:
