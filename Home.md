@@ -4,7 +4,7 @@
 it is PC application that provide the user with crowds of different branches of banks in his city. 
 
 # The problem it solves?
-It is known that banks are among the places that get crowded the most. A lot of time is wasted because of waiting
+It is known that banks are among the places that get crowded the most. A lot of time is wasted because of waiting.
 Therefore, if there is no immediate solution for the crowd itself, at least a person should be able to avoid the crowded times.
 
 # Services:
