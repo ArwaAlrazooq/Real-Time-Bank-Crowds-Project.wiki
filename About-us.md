@@ -1,4 +1,4 @@
-This application is developed during Open Source course in 2017
+This application is developed for the Open Source course in 2017
 by:
 
 * Arwa Alrazooq
