@@ -2,11 +2,15 @@ To make understanding process easier for new developers ,this page describes the
  
 
 ### The application consists of two function: 
-1) Crowdedness of Branches
-2)Lowest Crowd Branch 
+1. Crowdedness of Branches
+2. Lowest Crowd Branch 
 
 
 ## Workflow
-### bank branches crowds
+### Crowdedness of Branches
 
 ![](https://s23.postimg.org/mwneakc2z/image.png)
+
+### Lowest Crowd Branch 
+
+![](https://s18.postimg.org/f2wo9lvix/image.png)
