@@ -8,9 +8,8 @@ To make understanding process easier for new developers ,this page describes the
 
 ## Workflow
 ### Crowdedness of Branches
+![](https://s9.postimg.org/92fh2gu4f/f11.png)
 
-![](https://s23.postimg.org/mwneakc2z/image.png)
 
 ### Lowest Crowd Branch 
 
-![](https://s9.postimg.org/92fh2gu4f/f11.png)
