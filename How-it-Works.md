@@ -13,6 +13,5 @@ To make understanding process easier for new developers ,this page describes the
 
 ### Lowest Crowd Branch 
 
-![](https://s18.postimg.org/rpcvqgnih/image.png)
 
 ![](https://s10.postimg.org/s62wnjczd/f11.png)
