@@ -2,6 +2,7 @@ The project is developed in java programming language using Netbeans IDE. To ins
 
 ### 1. EXE File
 Simply download the exe file provided in the project github. 
+Link : `https://github.com/cla22ire/Real-Time-Bank-Crowds-Project/blob/master/Banks-1.0.exe`
 
 ### 2. Command Line
 Download the source code, then locate the following path
